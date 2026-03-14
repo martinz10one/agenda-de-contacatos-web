@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Agenda de Contactos</h1>
+
+        <form id="contacto-form">
+            <input type="hidden" id="index-edit">
+            <div class="form-group">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="tel" id="telefono" placeholder="Teléfono" required>
+                <input type="email" id="correo" placeholder="Correo electrónico" required>
+                <select id="categoria">
+                    <option value="Familia">Familia</option>
+                    <option value="Trabajo">Trabajo</option>
+                    <option value="Amigos">Amigos</option>
+                </select>
+            </div>
+            <button type="submit" id="btn-guardar">Guardar Contacto</button>
+        </form>
+
+        <hr>
+
+        <div class="filter-section">
+            <label>Filtrar por categoría:</label>
+            <select id="filtro-categoria">
+                <option value="Todos">Todos</option>
+                <option value="Familia">Familia</option>
+                <option value="Trabajo">Trabajo</option>
+                <option value="Amigos">Amigos</option>
+            </select>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Categoría</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="lista-contactos"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
